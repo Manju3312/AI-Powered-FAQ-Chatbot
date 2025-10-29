@@ -1,0 +1,18 @@
+[
+  {
+    "keyword": "pricing",
+    "answer": "Our pricing starts at $10/month. Contact sales@company.com for enterprise plans."
+  },
+  {
+    "keyword": "trial",
+    "answer": "We offer a 14-day free trial \u2014 no credit card required."
+  },
+  {
+    "keyword": "support",
+    "answer": "Support is available 24/7 via support@company.com."
+  },
+  {
+    "keyword": "refund",
+    "answer": "Refunds are available within 30 days under our refund policy."
+  }
+]
